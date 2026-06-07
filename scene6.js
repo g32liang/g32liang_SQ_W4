@@ -1,17 +1,19 @@
 // Scene 6
-let scene6Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Ending 5" };
-let scene6Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Ending 6" };
+let scene6Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Left" };
+let scene6Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Right" };
 
 function drawScene6() {
+  image(img_scene6, 0, 0, width, height);
+  
   fill(255);
   textAlign(CENTER, CENTER);
   textSize(32);
-  text("Scene 6: Path B-1", width / 2, 80);
+  text("The Pineapple Cave", width / 2, 80);
   
   textSize(16);
   fill(200);
-  text("You chose Scene 6", width / 2, 140);
-  text("Choose your ending", width / 2, 180);
+  text("You see a dark cave ahead", width / 2, 140);
+  text("In the dark, you feel your way to two paths:", width / 2, 180);
   
   let isHovered1 = isButtonHovered(scene6Button1);
   let isHovered2 = isButtonHovered(scene6Button2);

@@ -1,16 +1,20 @@
 // Scene 1
-let scene1Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Path A" };
-let scene1Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Path B" };
+let scene1Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Apple Orchard" };
+let scene1Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Banana Jungle" };
 
 function drawScene1() {
+  image(img_scene1, 0, 0, width, height);
+  
+  stroke(0);
+  strokeWeight(2);
   fill(255);
   textAlign(CENTER, CENTER);
   textSize(32);
-  text("Scene 1: Choose Your Path", width / 2, 80);
+  text("You wake up in a giant magical forest", width / 2, 80);
   
   textSize(16);
-  fill(200);
-  text("Click a button to proceed", width / 2, 140);
+  fill(255);
+  text("Where do you want to go?", width / 2, 140);
   
   let isHovered1 = isButtonHovered(scene1Button1);
   let isHovered2 = isButtonHovered(scene1Button2);

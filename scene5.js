@@ -1,17 +1,19 @@
 // Scene 5
-let scene5Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Ending 3" };
-let scene5Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Ending 4" };
+let scene5Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Left" };
+let scene5Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Right" };
 
 function drawScene5() {
+  image(img_scene5, 0, 0, width, height);
+  
   fill(255);
   textAlign(CENTER, CENTER);
   textSize(32);
-  text("Scene 5: Path A-2", width / 2, 80);
+  text("You arrive at the Apple Bridge", width / 2, 80);
   
   textSize(16);
   fill(200);
-  text("You chose Scene 5", width / 2, 140);
-  text("Choose your ending", width / 2, 180);
+  text("You cross the bridges and see a long river", width / 2, 140);
+  text("You've reached a crossroad:", width / 2, 180);
   
   let isHovered1 = isButtonHovered(scene5Button1);
   let isHovered2 = isButtonHovered(scene5Button2);

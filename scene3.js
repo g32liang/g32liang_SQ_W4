@@ -1,17 +1,19 @@
 // Scene 3
-let scene3Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Scene 6" };
-let scene3Button2 = { x: 550, y: 350, w: 150, h: 50, label: "Scene 7" };
+let scene3Button1 = { x: 250, y: 350, w: 150, h: 50, label: "Cave" };
+let scene3Button2 = { x: 550, y: 350, w: 150, h: 50, label: "River" };
 
 function drawScene3() {
+  image(img_scene3, 0, 0, width, height);
+  
   fill(255);
   textAlign(CENTER, CENTER);
   textSize(32);
-  text("Scene 3: Path B", width / 2, 80);
+  text("You enter the Banana Jungle", width / 2, 80);
   
   textSize(16);
   fill(200);
-  text("You chose Path B", width / 2, 140);
-  text("Choose your next path", width / 2, 180);
+  text("You pick a banana off the tree and continue walking", width / 2, 140);
+  text("You've reached a fork in the path:", width / 2, 180);
   
   let isHovered1 = isButtonHovered(scene3Button1);
   let isHovered2 = isButtonHovered(scene3Button2);

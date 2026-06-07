@@ -1,5 +1,27 @@
 let currentScene = 1;
 
+// Image variables
+let img_scene1, img_scene2, img_scene3, img_scene4, img_scene5, img_scene6, img_scene7;
+let img_ending1, img_ending2, img_ending3, img_ending4, img_ending5, img_ending6, img_ending7, img_ending8;
+
+function preload() {
+  img_scene1 = loadImage('assets/images/scene1.png');
+  img_scene2 = loadImage('assets/images/scene2.png');
+  img_scene3 = loadImage('assets/images/scene3.png');
+  img_scene4 = loadImage('assets/images/scene4.png');
+  img_scene5 = loadImage('assets/images/scene5.png');
+  img_scene6 = loadImage('assets/images/scene6.png');
+  img_scene7 = loadImage('assets/images/scene7.png');
+  img_ending1 = loadImage('assets/images/ending1.png');
+  img_ending2 = loadImage('assets/images/ending2.png');
+  img_ending3 = loadImage('assets/images/ending3.png');
+  img_ending4 = loadImage('assets/images/ending4.png');
+  img_ending5 = loadImage('assets/images/ending5.png');
+  img_ending6 = loadImage('assets/images/ending6.png');
+  img_ending7 = loadImage('assets/images/ending7.png');
+  img_ending8 = loadImage('assets/images/ending8.png');
+}
+
 function setup() {
   createCanvas(800, 450);
   textFont("monospace");
